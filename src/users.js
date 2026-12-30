@@ -3,7 +3,7 @@ const semver = require('semver');
 
 // Names of the active users, sorted.
 function activeNames(users) {
-  return _.pluck(_.filter(users, 'active'), 'name').sort();
+  return _.map(_.filter(users, 'active'), 'name').sort();
 }
 
 // Users whose client is older than the minimum supported version.
