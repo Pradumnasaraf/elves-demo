@@ -1,0 +1,14 @@
+{
+  "name": "elves-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node.js service with outdated dependencies, for trying Elves",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lodash": "^3.10.1",
+    "semver": "^6.3.1"
+  }
+}

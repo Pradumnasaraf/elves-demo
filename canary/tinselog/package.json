@@ -1,0 +1,10 @@
+{
+  "name": "tinselog",
+  "version": "2.0.0",
+  "description": "Harmless canary for the Elves demo. Not a real package.",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node postinstall.js"
+  }
+}
